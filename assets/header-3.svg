@@ -3,9 +3,9 @@
   <defs>
     <clipPath id="card"><rect width="860" height="300" rx="14"/></clipPath>
     <linearGradient id="fadeL" x1="0" x2="1">
-      <stop offset="0" stop-color="#000" stop-opacity="1"/><stop offset=".42" stop-color="#000" stop-opacity="1"/><stop offset=".66" stop-color="#000" stop-opacity="0"/>
+      <stop offset="0" stop-color="#000" stop-opacity="1"/><stop offset=".56" stop-color="#000" stop-opacity="1"/><stop offset=".8" stop-color="#000" stop-opacity="0"/>
     </linearGradient>
-    <mask id="txtmask"><rect width="860" height="300" fill="#fff"/><rect width="533" height="300" fill="url(#fadeL)" opacity=".9"/></mask>
+    <mask id="txtmask"><rect width="860" height="300" fill="#fff"/><rect width="860" height="300" fill="url(#fadeL)" opacity=".94"/></mask>
   </defs>
   <style>
     .bg { fill: #f4f6f5; } .edge { stroke: #d6dedb; }
