@@ -3,18 +3,18 @@
   <defs>
     <clipPath id="card"><rect width="860" height="300" rx="14"/></clipPath>
     <linearGradient id="fadeL" x1="0" x2="1">
-      <stop offset="0" stop-color="#000" stop-opacity="1"/><stop offset=".55" stop-color="#000" stop-opacity="0"/>
+      <stop offset="0" stop-color="#000" stop-opacity="1"/><stop offset=".42" stop-color="#000" stop-opacity="1"/><stop offset=".66" stop-color="#000" stop-opacity="0"/>
     </linearGradient>
-    <mask id="txtmask"><rect width="860" height="300" fill="#fff"/><rect width="533" height="300" fill="url(#fadeL)" opacity=".85"/></mask>
+    <mask id="txtmask"><rect width="860" height="300" fill="#fff"/><rect width="533" height="300" fill="url(#fadeL)" opacity=".9"/></mask>
   </defs>
   <style>
     .bg { fill: #f4f6f5; } .edge { stroke: #d6dedb; }
     .c { stroke: #a9bdb6; } .c.major { stroke: #6f8f85; } .flow { stroke: #2f7a68; }
-    .ink { fill: #13201c; } .mute { fill: #5d706a; } .accent { fill: #2f7a68; } .peak { fill: #2f7a68; }
+    .ink { fill: #13201c; } .mute { fill: #34463f; } .accent { fill: #2f7a68; } .peak { fill: #2f7a68; }
     @media (prefers-color-scheme: dark) {
       .bg { fill: #0e1513; } .edge { stroke: #22302c; }
       .c { stroke: #24352f; } .c.major { stroke: #3c5a51; } .flow { stroke: #6fd6b9; }
-      .ink { fill: #e8f1ee; } .mute { fill: #8aa29a; } .accent { fill: #6fd6b9; } .peak { fill: #6fd6b9; }
+      .ink { fill: #e8f1ee; } .mute { fill: #c2d4ce; } .accent { fill: #6fd6b9; } .peak { fill: #6fd6b9; }
     }
 
     .c, .flow { fill: none; stroke-width: 1; stroke-linecap: round; }
@@ -24,8 +24,8 @@
     .drift { animation: drift 40s ease-in-out infinite alternate; }
     @keyframes drift { from { transform: translate(0, 0) scale(1.04); } to { transform: translate(-18px, -8px) scale(1.04); } }
     .name { font: 700 64px Inter,'Segoe UI',-apple-system,BlinkMacSystemFont,'Noto Sans',Helvetica,Arial,sans-serif; letter-spacing: -2px; }
-    .tag { font: 15px 'JetBrains Mono','SF Mono',Consolas,'DejaVu Sans Mono',Menlo,monospace; }
-    .small { font: 12px 'JetBrains Mono','SF Mono',Consolas,'DejaVu Sans Mono',Menlo,monospace; }
+    .tag { font: 500 16px 'JetBrains Mono','SF Mono',Consolas,'DejaVu Sans Mono',Menlo,monospace; }
+    .small { font: 500 12.5px 'JetBrains Mono','SF Mono',Consolas,'DejaVu Sans Mono',Menlo,monospace; }
     .in1 { animation: in .9s cubic-bezier(.2,.7,.2,1) both; }
     .in2 { animation: in .9s .2s cubic-bezier(.2,.7,.2,1) both; }
     .in3 { animation: in .9s .4s cubic-bezier(.2,.7,.2,1) both; }

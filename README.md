@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/header.svg" alt="Alexlund, animated topographic map" width="100%">
+  <img src="./assets/header-2.svg" alt="Alexlund, animated topographic map" width="100%">
 </p>
 
 Into networking, Linux and servers. I like understanding how things work under the hood: how packets move, how services fit together, and what happens when something breaks.
