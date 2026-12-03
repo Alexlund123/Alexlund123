@@ -2,10 +2,10 @@
   <title>Alexlund</title>
   <defs>
     <clipPath id="card"><rect width="860" height="300" rx="14"/></clipPath>
-    <radialGradient id="halo" gradientUnits="userSpaceOnUse" cx="245" cy="168" r="290"
-                    gradientTransform="translate(245 168) scale(1 .48) translate(-245 -168)">
-      <stop offset="0" stop-color="#000" stop-opacity="1"/><stop offset=".6" stop-color="#000" stop-opacity=".97"/>
-      <stop offset=".82" stop-color="#000" stop-opacity=".45"/><stop offset="1" stop-color="#000" stop-opacity="0"/>
+    <radialGradient id="halo" gradientUnits="userSpaceOnUse" cx="430" cy="160" r="300"
+                    gradientTransform="translate(430 160) scale(1 .46) translate(-430 -160)">
+      <stop offset="0" stop-color="#000" stop-opacity=".8"/><stop offset=".55" stop-color="#000" stop-opacity=".74"/>
+      <stop offset=".8" stop-color="#000" stop-opacity=".35"/><stop offset="1" stop-color="#000" stop-opacity="0"/>
     </radialGradient>
     <mask id="txtmask"><rect width="860" height="300" fill="#fff"/><rect width="860" height="300" fill="url(#halo)"/></mask>
   </defs>
@@ -43,11 +43,10 @@
     </g></g>
   </g>
   <rect class="edge" x=".5" y=".5" width="859" height="299" rx="14" fill="none"/>
-  <text x="44" y="138" class="name ink in1">Alexlund</text>
-  <text x="46" y="174" class="tag mute in2">networking · linux · servers · homelab</text>
+  <text x="430.0" y="146" text-anchor="middle" class="name ink in1">Alexlund</text>
+  <text x="430.0" y="184" text-anchor="middle" class="tag mute in2">networking · linux · servers · homelab</text>
   <g class="in3">
-    <rect x="46" y="214" width="8" height="8" rx="4" class="accent"/>
-    <text x="62" y="222" class="small mute">always learning</text>
+    <rect x="364.0" y="214" width="8" height="8" rx="4" class="accent"/>
+    <text x="436.0" y="222" text-anchor="middle" class="small mute">always learning</text>
   </g>
-  <text x="836" y="280" text-anchor="end" class="small mute">contour interval 10 m</text>
 </svg>
