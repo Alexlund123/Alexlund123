@@ -2,10 +2,12 @@
   <title>Alexlund</title>
   <defs>
     <clipPath id="card"><rect width="860" height="300" rx="14"/></clipPath>
-    <linearGradient id="fadeL" x1="0" x2="1">
-      <stop offset="0" stop-color="#000" stop-opacity="1"/><stop offset=".56" stop-color="#000" stop-opacity="1"/><stop offset=".8" stop-color="#000" stop-opacity="0"/>
-    </linearGradient>
-    <mask id="txtmask"><rect width="860" height="300" fill="#fff"/><rect width="860" height="300" fill="url(#fadeL)" opacity=".94"/></mask>
+    <radialGradient id="halo" gradientUnits="userSpaceOnUse" cx="245" cy="168" r="290"
+                    gradientTransform="translate(245 168) scale(1 .48) translate(-245 -168)">
+      <stop offset="0" stop-color="#000" stop-opacity="1"/><stop offset=".6" stop-color="#000" stop-opacity=".97"/>
+      <stop offset=".82" stop-color="#000" stop-opacity=".45"/><stop offset="1" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="txtmask"><rect width="860" height="300" fill="#fff"/><rect width="860" height="300" fill="url(#halo)"/></mask>
   </defs>
   <style>
     .bg { fill: #f4f6f5; } .edge { stroke: #d6dedb; }
