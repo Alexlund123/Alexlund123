@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/hud.svg" alt="" width="100%">
+  <img src="./assets/world.svg" alt="" width="100%">
 </p>
 
 <p align="center">
