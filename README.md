@@ -1,14 +1,8 @@
 <p align="center">
-  <img src="./assets/header-5.svg" alt="Alexlund, animated topographic map" width="100%">
+  <img src="./assets/header-5.svg" alt=", animated topographic map" width="100%">
 </p>
 
-Into networking, Linux and servers. I like understanding how things work under the hood: how packets move, how services fit together, and what happens when something breaks.
-
 <p align="center"><img src="./assets/divider.svg" alt="" width="100%"></p>
-
-#### Interests
-
-`networking` `linux` `self-hosting` `virtualization` `security` `automation`
 
 #### Toolbox
 
