@@ -1,7 +1,5 @@
-<p align="center">
-  <img src="./assets/hologram.webp" alt="" width="100%">
-</p>
-
-<p align="center">
-  <img src="./assets/signal.svg" alt="" width="100%">
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/drift-dark.webp">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/drift-light.webp">
+  <img alt="" src="./assets/drift-dark.webp" width="100%">
+</picture>
