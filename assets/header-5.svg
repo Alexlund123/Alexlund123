@@ -43,10 +43,10 @@
     </g></g>
   </g>
   <rect class="edge" x=".5" y=".5" width="859" height="299" rx="14" fill="none"/>
-  <text x="430.0" y="146" text-anchor="middle" class="name ink in1">Alexlund</text>
+  <text x="430.0" y="146" text-anchor="middle" class="name ink in1"></text>
   <text x="430.0" y="184" text-anchor="middle" class="tag mute in2"></text>
   <g class="in3">
     <rect x="364.0" y="214" width="8" height="8" rx="4" class="accent"/>
-    <text x="436.0" y="222" text-anchor="middle" class="small mute">always learning</text>
+    <text x="436.0" y="222" text-anchor="middle" class="small mute"></text>
   </g>
 </svg>
