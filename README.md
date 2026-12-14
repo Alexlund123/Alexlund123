@@ -2,6 +2,10 @@
   <img src="./assets/header-5.svg" alt=", animated topographic map" width="100%">
 </p>
 
+<p align="center">
+  <img src="./assets/hologram-globe.webp" alt="" width="100%">
+</p>
+
 <p align="center"><img src="./assets/divider.svg" alt="" width="100%"></p>
 
 #### Toolbox
